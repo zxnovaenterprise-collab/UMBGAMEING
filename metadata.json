@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Arena - Gaming Zone Manager & Booking",
+  "description": "Full-stack gaming zone management platform featuring customer online booking, virtual queue, front-desk walk-in POS, live station countdowns, snack billing, and owner analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
