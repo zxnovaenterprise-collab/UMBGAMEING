@@ -25,15 +25,19 @@ export interface GameStoreData {
 
 export const INITIAL_CONCESSIONS: ConcessionItem[] = [
   { id: 'c1', name: 'Monster Energy / Red Bull 250ml', category: 'Drinks', price: 3.50, inStock: true },
-  { id: 'c2', name: 'Mountain Dew / Prime Hydration', category: 'Drinks', price: 3.00, inStock: true },
-  { id: 'c3', name: 'Pure Artesian Mineral Water', category: 'Drinks', price: 2.00, inStock: true },
-  { id: 'c4', name: 'Gourmet Movie-Style Popcorn', category: 'Snacks', price: 4.00, inStock: true },
-  { id: 'c5', name: 'Loaded Queso Nachos & Jalapeños', category: 'Snacks', price: 5.50, inStock: true },
-  { id: 'c6', name: 'Artisan Pepperoni Pizza Slice', category: 'Snacks', price: 4.50, inStock: true },
-  { id: 'c7', name: 'Gamer Fuel Sour Gummy Worms', category: 'Snacks', price: 3.00, inStock: true },
-  { id: 'c8', name: 'VIP Combo (2 Drinks + Popcorn + Nachos)', category: 'Combos', price: 13.50, inStock: true },
-  { id: 'c9', name: 'Pro Grip Anti-Sweat Gaming Gloves', category: 'Merch', price: 9.99, inStock: true },
-  { id: 'c10', name: 'Nexus Arena LED Silicone Wristband', category: 'Merch', price: 4.99, inStock: true },
+  { id: 'c2', name: 'Ghost Energy / Prime Hydration (Ice Pop)', category: 'Drinks', price: 3.25, inStock: true },
+  { id: 'c3', name: 'Mountain Dew Baja Blast 500ml', category: 'Drinks', price: 2.75, inStock: true },
+  { id: 'c4', name: 'Brown Sugar Iced Boba Milk Tea', category: 'Drinks', price: 5.00, inStock: true },
+  { id: 'c5', name: 'Pure Artesian Mineral Water', category: 'Drinks', price: 2.00, inStock: true },
+  { id: 'c6', name: 'Gourmet Movie-Style Hot Buttered Popcorn', category: 'Snacks', price: 4.00, inStock: true },
+  { id: 'c7', name: 'Loaded Queso Nachos, Jalapeños & Salsa', category: 'Snacks', price: 6.00, inStock: true },
+  { id: 'c8', name: 'Artisan Pepperoni & Mozzarella Pizza Slice', category: 'Snacks', price: 4.50, inStock: true },
+  { id: 'c9', name: 'Warm Bavarian Pretzel Bites with Warm Beer Cheese', category: 'Snacks', price: 5.50, inStock: true },
+  { id: 'c10', name: 'Gamer Fuel Sour Neon Gummy Worms', category: 'Snacks', price: 3.00, inStock: true },
+  { id: 'c11', name: 'VIP Ultimate Combo (2 Drinks + Popcorn + Nachos + Candy)', category: 'Combos', price: 14.50, inStock: true },
+  { id: 'c12', name: 'Squad Pizza Box (Whole 8-Slice Pizza + 4 Sodas)', category: 'Combos', price: 22.00, inStock: true },
+  { id: 'c13', name: 'Pro Grip Anti-Sweat Breathable Gaming Gloves', category: 'Merch', price: 9.99, inStock: true },
+  { id: 'c14', name: 'Nexus Arena RGB Silicone Sync Wristband', category: 'Merch', price: 4.99, inStock: true },
 ];
 
 export const INITIAL_CUSTOMERS: CustomerProfile[] = [
@@ -58,9 +62,9 @@ export const INITIAL_CUSTOMERS: CustomerProfile[] = [
     phone: '(555) 876-5432',
     avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80',
     tier: 'Pro Gamer',
-    points: 210,
-    totalVisits: 7,
-    currentPunchCard: 2,
+    points: 310,
+    totalVisits: 8,
+    currentPunchCard: 3,
     freeRewardsEarned: 1,
     favoriteStationCategory: 'VR Pod',
     createdAt: '2026-03-04'
@@ -72,9 +76,9 @@ export const INITIAL_CUSTOMERS: CustomerProfile[] = [
     phone: '(555) 432-1098',
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
     tier: 'Pro Gamer',
-    points: 175,
-    totalVisits: 6,
-    currentPunchCard: 1,
+    points: 245,
+    totalVisits: 7,
+    currentPunchCard: 2,
     freeRewardsEarned: 1,
     favoriteStationCategory: 'Console Lounge',
     createdAt: '2026-04-18'
@@ -85,13 +89,69 @@ export const INITIAL_CUSTOMERS: CustomerProfile[] = [
     email: 'elena.r@example.com',
     phone: '(555) 789-0123',
     avatar: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=150&auto=format&fit=crop&q=80',
+    tier: 'Pro Gamer',
+    points: 190,
+    totalVisits: 5,
+    currentPunchCard: 5, // Punch card ready to redeem!
+    freeRewardsEarned: 1,
+    favoriteStationCategory: 'Pool / Billiards',
+    createdAt: '2026-05-20'
+  },
+  {
+    id: 'cust-5',
+    name: 'David Kim',
+    email: 'david.k@example.com',
+    phone: '(555) 912-3344',
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80',
+    tier: 'VIP Legend',
+    points: 620,
+    totalVisits: 18,
+    currentPunchCard: 3,
+    freeRewardsEarned: 4,
+    favoriteStationCategory: 'Racing Simulator',
+    createdAt: '2026-01-05'
+  },
+  {
+    id: 'cust-6',
+    name: 'Zoe Chen',
+    email: 'zoe.c@example.com',
+    phone: '(555) 321-7654',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
     tier: 'Rookie',
-    points: 60,
+    points: 85,
     totalVisits: 2,
     currentPunchCard: 2,
     freeRewardsEarned: 0,
-    favoriteStationCategory: 'Pool / Billiards',
-    createdAt: '2026-06-20'
+    favoriteStationCategory: 'Arcade & Rhythm',
+    createdAt: '2026-07-10'
+  },
+  {
+    id: 'cust-7',
+    name: 'Jordan Sparks',
+    email: 'jordan.s@example.com',
+    phone: '(555) 345-9876',
+    avatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80',
+    tier: 'Pro Gamer',
+    points: 340,
+    totalVisits: 9,
+    currentPunchCard: 4,
+    freeRewardsEarned: 2,
+    favoriteStationCategory: 'Racing Simulator',
+    createdAt: '2026-02-14'
+  },
+  {
+    id: 'cust-8',
+    name: 'Maya Lin',
+    email: 'maya.lin@example.com',
+    phone: '(555) 667-8899',
+    avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80',
+    tier: 'Rookie',
+    points: 40,
+    totalVisits: 1,
+    currentPunchCard: 1,
+    freeRewardsEarned: 0,
+    favoriteStationCategory: 'VR Pod',
+    createdAt: '2026-08-01'
   }
 ];
 
@@ -135,7 +195,7 @@ export function getInitialStations(): Station[] {
         ],
         addOns: [
           { item: INITIAL_CONCESSIONS[0], quantity: 1 },
-          { item: INITIAL_CONCESSIONS[3], quantity: 1 }
+          { item: INITIAL_CONCESSIONS[5], quantity: 1 }
         ],
         discountAmount: 0,
         notes: 'Requested Arizona Sunshine 2 co-op loadout',
@@ -182,6 +242,7 @@ export function getInitialStations(): Station[] {
         sessionId: 'sess-102',
         customerName: 'David Kim',
         customerPhone: '(555) 912-3344',
+        customerEmail: 'david.k@example.com',
         stationId: 'st-3',
         stationName: 'Apex F1 Pro Motion Rig 1',
         startTime: createTime(-52),
@@ -250,8 +311,8 @@ export function getInitialStations(): Station[] {
         baseCost: 26,
         extensions: [],
         addOns: [
-          { item: INITIAL_CONCESSIONS[4], quantity: 1 },
-          { item: INITIAL_CONCESSIONS[7], quantity: 1 }
+          { item: INITIAL_CONCESSIONS[6], quantity: 1 },
+          { item: INITIAL_CONCESSIONS[10], quantity: 1 }
         ],
         discountAmount: 0,
         notes: 'FIFA 24 2v2 Tournament mode',
@@ -309,7 +370,7 @@ export function getInitialStations(): Station[] {
         baseCost: 24,
         extensions: [],
         addOns: [
-          { item: INITIAL_CONCESSIONS[2], quantity: 2 }
+          { item: INITIAL_CONCESSIONS[4], quantity: 2 }
         ],
         discountAmount: 0,
         notes: 'Friend 8-ball match',
@@ -376,6 +437,44 @@ export function getInitialStations(): Station[] {
       maintenanceNotes: 'Up arrow pad sensor bracket replacement in progress. Scheduled to finish at 3:00 PM.',
       totalPlayHours: 360,
       totalRevenue: 6480
+    },
+    {
+      id: 'st-11',
+      name: 'VR Cyber Arena X (4-Player Free Roam)',
+      code: 'VR-03',
+      category: 'VR Pod',
+      description: 'Huge 8x8m wireless free-roam arena with haptic feedback vests, tracked rifles, and spectator stadium seating.',
+      image: 'https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=800&auto=format&fit=crop&q=80',
+      specs: ['4x Vive Focus 3 Wireless', 'TactSuit X40 + Haptic Rifle', '8x8m Open Obstacle Grid', '4K Spectator Video Wall'],
+      games: ['Dead Ahead: Zombie Siege', 'Cyber Clash 2v2', 'Ghostbusters VR Arena', 'Zero Caliber Co-Op', 'Pavlov VR Squad'],
+      minPlayers: 2,
+      maxPlayers: 4,
+      pricing: { rate15m: 18, rate30m: 32, rate60m: 55, rateSession: 40 },
+      status: 'available',
+      currentSession: null,
+      lastMaintenanceDate: '2026-08-18',
+      maintenanceNotes: 'Calibrated arena room-scale boundary beacons and battery docks.',
+      totalPlayHours: 215,
+      totalRevenue: 6890
+    },
+    {
+      id: 'st-12',
+      name: 'Nintendo Switch 8-Player Party Booth',
+      code: 'CON-03',
+      category: 'Console Lounge',
+      description: 'Family & party gaming booth with 8 Joy-Cons, Pro Controllers, 65" 4K TV, and custom Mario Kart & Smash Bros tournaments.',
+      image: 'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=800&auto=format&fit=crop&q=80',
+      specs: ['Nintendo Switch OLED', '8x Joy-Con + 4x Pro Controllers', '65" Sony 4K Display', 'Party Sound Bar'],
+      games: ['Super Smash Bros. Ultimate', 'Mario Kart 8 Deluxe (48 Tracks)', 'Mario Party Superstars', 'Overcooked 2', 'Boomerang Fu', 'Just Dance 2024'],
+      minPlayers: 2,
+      maxPlayers: 8,
+      pricing: { rate15m: 8, rate30m: 14, rate60m: 24, rateSession: 18 },
+      status: 'available',
+      currentSession: null,
+      lastMaintenanceDate: '2026-08-15',
+      maintenanceNotes: 'Battery checks on all 8 Joy-Con controllers.',
+      totalPlayHours: 420,
+      totalRevenue: 9350
     }
   ];
 }
@@ -383,6 +482,7 @@ export function getInitialStations(): Station[] {
 export function getInitialBookings(): Booking[] {
   const today = new Date().toISOString().split('T')[0];
   const tomorrow = new Date(Date.now() + 86400000).toISOString().split('T')[0];
+  const dayAfterTomorrow = new Date(Date.now() + 172800000).toISOString().split('T')[0];
 
   return [
     {
@@ -483,6 +583,66 @@ export function getInitialBookings(): Booking[] {
       createdAt: new Date().toISOString(),
       paymentMethod: 'credit_card',
       paymentStatus: 'paid'
+    },
+    {
+      id: 'bk-1006',
+      confirmationCode: 'NX-3341',
+      stationId: 'st-4',
+      stationName: 'Apex F1 Pro Motion Rig 2',
+      category: 'Racing Simulator',
+      customerName: 'Maya Lin',
+      customerEmail: 'maya.lin@example.com',
+      customerPhone: '(555) 667-8899',
+      date: tomorrow,
+      timeSlot: '15:00',
+      durationMinutes: 60,
+      playerCount: 1,
+      totalPrice: 32.00,
+      status: 'confirmed',
+      createdAt: new Date(Date.now() - 10000000).toISOString(),
+      paymentMethod: 'apple_pay',
+      paymentStatus: 'paid',
+      specialRequests: 'Assetto Corsa Nürburgring track'
+    },
+    {
+      id: 'bk-1007',
+      confirmationCode: 'NX-6112',
+      stationId: 'st-11',
+      stationName: 'VR Cyber Arena X (4-Player Free Roam)',
+      category: 'VR Pod',
+      customerName: 'Brandon Walsh & Squad',
+      customerEmail: 'b.walsh@example.com',
+      customerPhone: '(555) 888-4321',
+      date: tomorrow,
+      timeSlot: '20:00',
+      durationMinutes: 60,
+      playerCount: 4,
+      totalPrice: 55.00,
+      status: 'confirmed',
+      createdAt: new Date(Date.now() - 36000000).toISOString(),
+      paymentMethod: 'credit_card',
+      paymentStatus: 'paid',
+      specialRequests: 'Dead Ahead: Zombie Siege 4-Player campaign'
+    },
+    {
+      id: 'bk-1008',
+      confirmationCode: 'NX-5289',
+      stationId: 'st-12',
+      stationName: 'Nintendo Switch 8-Player Party Booth',
+      category: 'Console Lounge',
+      customerName: 'Zoe Chen',
+      customerEmail: 'zoe.c@example.com',
+      customerPhone: '(555) 321-7654',
+      date: dayAfterTomorrow,
+      timeSlot: '16:00',
+      durationMinutes: 120,
+      playerCount: 6,
+      totalPrice: 48.00,
+      status: 'confirmed',
+      createdAt: new Date(Date.now() - 20000000).toISOString(),
+      paymentMethod: 'credit_card',
+      paymentStatus: 'paid',
+      specialRequests: 'Birthday Mario Kart Tournament'
     }
   ];
 }
@@ -497,10 +657,10 @@ export function getInitialQueue(): QueueEntry[] {
       partySize: 2,
       requestedCategory: 'VR Pod',
       preferredStationId: 'st-1',
-      joinedAt: new Date(now.getTime() - 12 * 60000).toISOString(),
-      estimatedWaitMinutes: 15,
+      joinedAt: new Date(now.getTime() - 14 * 60000).toISOString(),
+      estimatedWaitMinutes: 12,
       status: 'waiting',
-      notes: 'Wants Beat Saber 2-player'
+      notes: 'Wants Beat Saber 2-player or Arizona Sunshine'
     },
     {
       id: 'q-2',
@@ -508,10 +668,34 @@ export function getInitialQueue(): QueueEntry[] {
       customerPhone: '(555) 443-8877',
       partySize: 1,
       requestedCategory: 'Racing Simulator',
-      joinedAt: new Date(now.getTime() - 6 * 60000).toISOString(),
-      estimatedWaitMinutes: 8,
+      preferredStationId: 'st-3',
+      joinedAt: new Date(now.getTime() - 8 * 60000).toISOString(),
+      estimatedWaitMinutes: 6,
       status: 'waiting',
-      notes: 'Any F1 rig'
+      notes: 'Any F1 motion rig with paddle shifters'
+    },
+    {
+      id: 'q-3',
+      customerName: 'Evan Morales',
+      customerPhone: '(555) 776-5544',
+      partySize: 4,
+      requestedCategory: 'Console Lounge',
+      preferredStationId: 'st-5',
+      joinedAt: new Date(now.getTime() - 4 * 60000).toISOString(),
+      estimatedWaitMinutes: 20,
+      status: 'waiting',
+      notes: 'Tekken 8 or FC 24'
+    },
+    {
+      id: 'q-4',
+      customerName: 'Liam O\'Connor',
+      customerPhone: '(555) 234-9988',
+      partySize: 2,
+      requestedCategory: 'Pool / Billiards',
+      joinedAt: new Date(now.getTime() - 2 * 60000).toISOString(),
+      estimatedWaitMinutes: 35,
+      status: 'waiting',
+      notes: 'Diamond 9ft Table'
     }
   ];
 }
@@ -522,7 +706,7 @@ export function getInitialMaintenanceRecords(): MaintenanceRecord[] {
       id: 'm-1',
       stationId: 'st-10',
       stationName: 'Rhythm Stage (DDR & Sound Voltex)',
-      serviceDate: '2026-08-16',
+      serviceDate: '2026-08-19',
       technician: 'Kenji Sato (ArcadeTech LLC)',
       description: 'Replacing Up-arrow optic sensor and checking grounding loop.',
       cost: 140,
@@ -553,9 +737,29 @@ export function getInitialMaintenanceRecords(): MaintenanceRecord[] {
       stationId: 'st-1',
       stationName: 'VR Odyssey Pod Alpha',
       serviceDate: '2026-08-10',
-      technician: 'Staff In-House',
+      technician: 'Staff In-House (Devon K.)',
       description: 'Deep optical sanitizer wash, cable suspension bungee replacement.',
       cost: 45,
+      status: 'Completed'
+    },
+    {
+      id: 'm-5',
+      stationId: 'st-5',
+      stationName: 'PS5 Pro VIP Lounge Alpha',
+      serviceDate: '2026-08-05',
+      technician: 'Staff In-House',
+      description: 'Thermal paste check, high-speed intake dust cleaning, DualSense stick drift calibration.',
+      cost: 30,
+      status: 'Completed'
+    },
+    {
+      id: 'm-6',
+      stationId: 'st-11',
+      stationName: 'VR Cyber Arena X (4-Player Free Roam)',
+      serviceDate: '2026-08-18',
+      technician: 'Vive Enterprise Support',
+      description: 'Spatial lighthouse calibration and wireless Wi-Fi 6E mesh access point testing.',
+      cost: 180,
       status: 'Completed'
     }
   ];
@@ -564,8 +768,8 @@ export function getInitialMaintenanceRecords(): MaintenanceRecord[] {
 export function getInitialReceipts(): BillReceipt[] {
   return [
     {
-      receiptId: 'REC-20260817-001',
-      transactionDate: '2026-08-17 11:45',
+      receiptId: 'REC-20260819-001',
+      transactionDate: '2026-08-19 11:45',
       customerName: 'Samira Patel',
       customerPhone: '(555) 777-1234',
       stationName: 'VR Odyssey Pod Beta',
@@ -577,7 +781,7 @@ export function getInitialReceipts(): BillReceipt[] {
       extensionCharges: 0,
       items: [
         { name: 'Monster Energy 250ml', quantity: 2, unitPrice: 3.50, total: 7.00 },
-        { name: 'Gourmet Movie-Style Popcorn', quantity: 1, unitPrice: 4.00, total: 4.00 }
+        { name: 'Gourmet Movie-Style Hot Buttered Popcorn', quantity: 1, unitPrice: 4.00, total: 4.00 }
       ],
       itemsSubtotal: 11.00,
       subtotal: 49.00,
@@ -589,8 +793,8 @@ export function getInitialReceipts(): BillReceipt[] {
       loyaltyPointsEarned: 52
     },
     {
-      receiptId: 'REC-20260817-002',
-      transactionDate: '2026-08-17 12:50',
+      receiptId: 'REC-20260819-002',
+      transactionDate: '2026-08-19 12:50',
       customerName: 'Nathan Drake',
       customerPhone: '(555) 654-3210',
       stationName: 'Apex F1 Pro Motion Rig 2',
@@ -601,21 +805,22 @@ export function getInitialReceipts(): BillReceipt[] {
       timeCharge: 18.00,
       extensionCharges: 10.00,
       items: [
-        { name: 'Mountain Dew', quantity: 1, unitPrice: 3.00, total: 3.00 }
+        { name: 'Ghost Energy / Prime Hydration', quantity: 1, unitPrice: 3.25, total: 3.25 }
       ],
-      itemsSubtotal: 3.00,
-      subtotal: 31.00,
-      tax: 2.48,
+      itemsSubtotal: 3.25,
+      subtotal: 31.25,
+      tax: 2.50,
       discount: 5.00,
-      total: 28.48,
+      total: 28.75,
       paymentMethod: 'Apple Pay',
       staffName: 'Devon K. (Front Desk)',
       loyaltyPointsEarned: 28
     },
     {
-      receiptId: 'REC-20260817-003',
-      transactionDate: '2026-08-17 13:30',
+      receiptId: 'REC-20260819-003',
+      transactionDate: '2026-08-19 13:30',
       customerName: 'Jessica Wu & Friends',
+      customerPhone: '(555) 998-1122',
       stationName: 'PS5 Pro VIP Lounge Alpha',
       stationCode: 'CON-01',
       startTime: '12:30 PM',
@@ -624,16 +829,65 @@ export function getInitialReceipts(): BillReceipt[] {
       timeCharge: 26.00,
       extensionCharges: 0,
       items: [
-        { name: 'VIP Combo (2 Drinks + Popcorn + Nachos)', quantity: 1, unitPrice: 13.50, total: 13.50 }
+        { name: 'VIP Ultimate Combo (2 Drinks + Popcorn + Nachos + Candy)', quantity: 1, unitPrice: 14.50, total: 14.50 }
       ],
-      itemsSubtotal: 13.50,
-      subtotal: 39.50,
-      tax: 3.16,
+      itemsSubtotal: 14.50,
+      subtotal: 40.50,
+      tax: 3.24,
       discount: 0,
-      total: 42.66,
+      total: 43.74,
       paymentMethod: 'Cash',
       staffName: 'Sarah M. (Floor Lead)',
-      loyaltyPointsEarned: 42
+      loyaltyPointsEarned: 43
+    },
+    {
+      receiptId: 'REC-20260819-004',
+      transactionDate: '2026-08-19 14:15',
+      customerName: 'Marcus Vance',
+      customerPhone: '(555) 234-5678',
+      stationName: 'Apex F1 Pro Motion Rig 1',
+      stationCode: 'SIM-01',
+      startTime: '01:15 PM',
+      endTime: '02:15 PM',
+      durationMinutes: 60,
+      timeCharge: 32.00,
+      extensionCharges: 0,
+      items: [
+        { name: 'Monster Energy / Red Bull', quantity: 1, unitPrice: 3.50, total: 3.50 },
+        { name: 'Warm Bavarian Pretzel Bites with Warm Beer Cheese', quantity: 1, unitPrice: 5.50, total: 5.50 }
+      ],
+      itemsSubtotal: 9.00,
+      subtotal: 41.00,
+      tax: 3.28,
+      discount: 4.10, // 10% VIP Legend discount
+      total: 40.18,
+      paymentMethod: 'Credit Card (Mastercard ···· 9012)',
+      staffName: 'Devon K. (Front Desk)',
+      loyaltyPointsEarned: 40
+    },
+    {
+      receiptId: 'REC-20260819-005',
+      transactionDate: '2026-08-19 15:40',
+      customerName: 'Elena Rostova',
+      customerPhone: '(555) 789-0123',
+      stationName: 'Tournament 9ft Billiard Table #2',
+      stationCode: 'POOL-02',
+      startTime: '02:30 PM',
+      endTime: '03:30 PM',
+      durationMinutes: 60,
+      timeCharge: 24.00,
+      extensionCharges: 0,
+      items: [
+        { name: 'Brown Sugar Iced Boba Milk Tea', quantity: 2, unitPrice: 5.00, total: 10.00 }
+      ],
+      itemsSubtotal: 10.00,
+      subtotal: 34.00,
+      tax: 2.72,
+      discount: 0,
+      total: 36.72,
+      paymentMethod: 'Apple Pay',
+      staffName: 'Sarah M. (Floor Lead)',
+      loyaltyPointsEarned: 36
     }
   ];
 }
@@ -653,7 +907,11 @@ class StoreManager {
 
       if (fs.existsSync(DATA_FILE)) {
         const content = fs.readFileSync(DATA_FILE, 'utf-8');
-        return JSON.parse(content);
+        const parsed = JSON.parse(content);
+        // Ensure all sample stations and customers are synced if new ones added
+        if (parsed.stations && parsed.stations.length >= 10) {
+          return parsed;
+        }
       }
     } catch (e) {
       console.error('Failed to load existing data file, initializing fresh state:', e);

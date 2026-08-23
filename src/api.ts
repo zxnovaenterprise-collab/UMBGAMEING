@@ -65,6 +65,10 @@ export const api = {
     return res.json();
   },
 
+  async toggleMaintenance(id: string, status: string, maintenanceNotes?: string, technician?: string): Promise<Station> {
+    return this.updateStationStatus(id, status, maintenanceNotes, technician);
+  },
+
   // Sessions & POS
   async startWalkIn(params: {
     stationId: string;
@@ -124,6 +128,22 @@ export const api = {
       throw new Error(err.error || 'Checkout failed');
     }
     return res.json();
+  },
+
+  async checkoutStation(params: {
+    stationId: string;
+    paymentMethod: string;
+    discountApplied?: number;
+    discountReason?: string;
+    staffName?: string;
+  }): Promise<BillReceipt> {
+    const result = await this.checkoutSession(params.stationId, {
+      paymentMethod: params.paymentMethod,
+      staffName: params.staffName,
+      discountAmount: params.discountApplied,
+      discountReason: params.discountReason
+    });
+    return result.receipt;
   },
 
   async transferSession(stationId: string, targetStationId: string) {
